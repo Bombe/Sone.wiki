@@ -1,1 +1,1 @@
-Welcome to the Sone wiki!
+How to [[compile Sone|Compiling]].
