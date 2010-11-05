@@ -15,7 +15,7 @@ Installing the utils package is straight-forward. Use `mvn install` to compile a
 Compile fred normally, then use Maven to install the file in a Maven-conform location that Sone can use.
 
     ant clean dist
-    mvn install:install-file -Dfile=lib/freenet-cvs-snapshot.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1298 -Dpackaging=jar -DgeneratePom=true
+    mvn install:install-file -Dfile=dist/freenet.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1298 -Dpackaging=jar -DgeneratePom=true
 
 Remember to substitute the correct version number of your fred checkout.
 
