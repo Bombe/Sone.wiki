@@ -19,6 +19,10 @@ Compile fred normally, then use Maven to install the file in a Maven-conform loc
 
 Remember to substitute the correct version number of your fred checkout.
 
+## Install freenet-ext
+
+    mvn install:install-file -Dfile=lib/freenet-ext.jar -DgroupId=org.freenetproject -DartifactId=freenet-ext -Dversion=26 -Dpackaging=jar -DgeneratePom=true
+
 ## Install Sone
 
 Now, compiling Maven is trivial:
