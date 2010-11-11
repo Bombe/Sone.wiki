@@ -8,7 +8,7 @@ Compiling Sone is currently a bit tricky.
 
 ## Install the utils package
 
-Installing the utils package is straight-forward. Use `mvn install` to compile and install the compiled package; remember to compile the `next` branch!
+Installing the utils package is straight-forward. Use `mvn install` to compile and install the compiled package; remember to compile the `next` branch! Also, you probably need to set the version number in `pom.xml` to `0.6.2-SNAPSHOT` (or whatever version Sone currently requires). (Yes, I need to fix the version number on the utils project. :)
 
 ## Install a package of fred
 
