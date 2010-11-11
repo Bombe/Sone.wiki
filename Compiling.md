@@ -4,11 +4,16 @@ Compiling Sone is currently a bit tricky.
 
 * Maven.
 * The [[utils|http://github.com/Bombe/utils]] package.
+* The [[utils.json|http://github.com/Bombe/utils.json]] package.
 * A checkout of [[fred|http://github.com/freenet/fred-staging]].
 
 ## Install the utils package
 
 Installing the utils package is straight-forward. Use `mvn install` to compile and install the compiled package; remember to compile the `next` branch! Also, you probably need to set the version number in `pom.xml` to `0.6.2-SNAPSHOT` (or whatever version Sone currently requires). (Yes, I need to fix the version number on the utils project. :)
+
+## Installing the utils.json package.
+
+See description for the utils package above. It’s basically the same.
 
 ## Install a package of fred
 
