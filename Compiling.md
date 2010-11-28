@@ -19,10 +19,11 @@ See description for the utils package above. It’s basically the same.
 
 Compile fred normally, then use Maven to install the file in a Maven-conform location that Sone can use.
 
+    git checkout build01298
     ant clean dist
     mvn install:install-file -Dfile=dist/freenet.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1298 -Dpackaging=jar -DgeneratePom=true
 
-Remember to substitute the correct version number of your fred checkout.
+Remember to substitute the correct version numbers of your fred checkout! The required version number is contained in Sone’s `pom.xml` file.
 
 ## Install freenet-ext
 
