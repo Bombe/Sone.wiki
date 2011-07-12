@@ -19,9 +19,9 @@ See description for the utils package above. You might have to use the “next�
 
 Compile fred normally, then use Maven to install the file in a Maven-conform location that Sone can use.
 
-    git checkout build01298
+    git checkout build01336
     ant clean dist
-    mvn install:install-file -Dfile=dist/freenet.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1298 -Dpackaging=jar -DgeneratePom=true
+    mvn install:install-file -Dfile=dist/freenet.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1336 -Dpackaging=jar -DgeneratePom=true
 
 Remember to substitute the correct version numbers of your fred checkout! The required version number is contained in Sone’s `pom.xml` file.
 
