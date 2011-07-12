@@ -29,6 +29,8 @@ Remember to substitute the correct version numbers of your fred checkout! The re
 
     mvn install:install-file -Dfile=lib/freenet-ext.jar -DgroupId=org.freenetproject -DartifactId=freenet-ext -Dversion=26 -Dpackaging=jar -DgeneratePom=true
 
+Note that even though freenet-ext has already advanced to version 27, there is no way to track the version number correctly due to Freenet’s missing/broken (depending on your definition) version handling when it comes to freenet-ext.
+
 ## Install Sone
 
 Now, compiling Maven is trivial:
