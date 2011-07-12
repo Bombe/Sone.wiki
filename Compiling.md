@@ -31,7 +31,7 @@ Remember to substitute the correct version numbers of your fred checkout! The re
 
 Note that even though freenet-ext has already advanced to version 27, there is no way to track the version number correctly due to Freenet’s missing/broken (depending on your definition) version handling when it comes to freenet-ext. Also, I might have made the mistake of calling it version 26 when it already was 27. Again, I blame this on insufficient possibilities to track down which version number actually the current version of freenet-ext at the time of build 1336.
 
-Build 1336 does not build with the current version of freenet-ext so you have to get yourself an older version of freenet-ext. 27-pre7 makes freenet compile.
+Build 1336 does not build with the current version of freenet-ext so you have to get yourself an older version of freenet-ext. 27-pre7 makes freenet compile. (It will have to be installed as version 26; I will fix this with one of the next versions of Sone.)
 
 ## Install Sone
 
