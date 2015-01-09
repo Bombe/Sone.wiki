@@ -23,7 +23,7 @@ Compile fred normally, then use Maven to install the file in a Maven-conform loc
     ant clean dist
     mvn install:install-file -Dfile=dist/freenet.jar -DgroupId=org.freenetproject -DartifactId=fred -Dversion=0.7.5.1336 -Dpackaging=jar -DgeneratePom=true
 
-Remember to substitute the correct version numbers of your fred checkout! The required version number is contained in Sone’s `pom.xml` file.
+Remember to substitute the correct version numbers of your fred checkout! The required version number is contained in Sone’s `pom.xml` file. However, you need to make sure that your `freenet.jar` actually contains the correct version! Pre-release versions are added as patch versions 99, e.g. 1468-pre1 is installed as version 0.7.5.1467.99.1.
 
 ## Install freenet-ext
 
